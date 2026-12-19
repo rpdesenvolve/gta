@@ -1,0 +1,132 @@
+.controller.xbox {
+    /* CONFIGURACOES: EDITE APENAS ESTES VALORES */
+    --cor-freio-LT: #E80000;
+    --cor-acelerador-RT: #FFCD00;
+    --cor-ponto-analogico-direito: #FFFFFF;
+    --textura-analogico-esquerdo: url("data:image/png;base64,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");
+
+    /* Sprite: pressionado na esquerda, solto na direita */
+    --pos-LS-solto: -85px 0;
+    --pos-LS-pressionado: 0 0;
+
+    width: 750px;
+    height: 630px;
+    background: none !important;
+}
+
+.xbox.white, .xbox.disconnected { background: none !important; }
+.xbox.disconnected div { display: none; }
+
+.xbox .triggers {
+    position: absolute;
+    top: 19px;
+    left: 263.5148px !important;
+    width: 68px !important;
+    height: 83px;
+    z-index: 4;
+    isolation: isolate;
+}
+
+.xbox .triggers::before, .xbox .triggers::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 28px;
+    height: 83px;
+    box-sizing: border-box;
+    border: 3px solid #000;
+    background: transparent;
+    z-index: 2;
+    pointer-events: none;
+}
+.xbox .triggers::before { left: 0; }
+.xbox .triggers::after { left: 40px; }
+
+.xbox .trigger {
+    position: absolute;
+    top: 3px;
+    width: 22px !important;
+    height: 77px;
+    opacity: 0;
+    z-index: 1;
+    float: none;
+    transform: none;
+}
+.xbox .trigger.left {
+    left: 3px !important;
+    background: var(--cor-freio-LT);
+    background: linear-gradient(180deg, rgba(255,255,255,.23) 0%, transparent 45%, rgba(0,0,0,.25) 100%), var(--cor-freio-LT);
+}
+.xbox .trigger.right {
+    left: 43px !important;
+    background: var(--cor-acelerador-RT);
+    background: linear-gradient(180deg, rgba(255,255,255,.23) 0%, transparent 45%, rgba(0,0,0,.25) 100%), var(--cor-acelerador-RT);
+}
+
+.xbox .sticks {
+    position: absolute;
+    width: 83px;
+    height: 83px;
+    left: 353.5px;
+    top: 19px;
+    z-index: 5;
+}
+.xbox .stick {
+    position: absolute;
+    width: 83px;
+    height: 83px;
+}
+.xbox .stick.left {
+    display: block !important;
+    left: -194.9704px;
+    top: 0;
+    background-image: var(--textura-analogico-esquerdo) !important;
+    background-size: 168px 83px !important;
+    background-repeat: no-repeat !important;
+    background-position: var(--pos-LS-solto) !important;
+}
+.xbox .stick.left.pressed {
+    background-position: var(--pos-LS-pressionado) !important;
+}
+
+.xbox .sticks::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 83px;
+    height: 83px;
+    box-sizing: border-box;
+    border-radius: 50%;
+    background: radial-gradient(circle, #1c1c20 0 51%, transparent 52%),
+                repeating-conic-gradient(#47474b 0deg 5deg, #29292d 5deg 10deg);
+    border: 3px solid #17171b;
+    box-shadow: inset 0 0 0 3px #3c3c40, inset 0 0 0 7px #141417;
+    opacity: .85;
+    pointer-events: none;
+    z-index: 0;
+}
+.xbox .stick.right {
+    display: block !important;
+    left: 0;
+    top: 0;
+    background: none !important;
+    z-index: 2;
+}
+.xbox .stick.right::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: var(--cor-ponto-analogico-direito);
+    box-shadow: 0 0 7px var(--cor-ponto-analogico-direito);
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+.xbox .bumpers, .xbox .arrows, .xbox .quadrant,
+.xbox .abxy, .xbox .dpad { display: none !important; }
+.xbox.half { margin-top: -315px; }
